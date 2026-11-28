@@ -657,19 +657,21 @@ const WA_DEV = `${PROMO_WA_BASE}?text=${encodeURIComponent(
   }
 </style>
 
-<script>
+<script is:inline>
   (() => {
     const widget = document.getElementById("cp-promo-widget");
     const card = document.getElementById("cp-promo-card");
     const minBtn = document.getElementById("cp-promo-minimize");
     const launcher = document.getElementById("cp-promo-launcher");
     const progressBar = document.getElementById("cp-promo-progress-bar");
-    const progressWrap = progressBar?.parentElement;
+    const progressWrap = progressBar ? progressBar.parentElement : null;
 
     if (!widget || !card || !minBtn || !launcher) return;
 
     const SHOW_DELAY_MS = 1000;
     const AUTO_MINIMIZE_MS = 9000;
+    const STORAGE_KEY = "cp_promo_last_shown_at";
+    const COOLDOWN_MS = 6 * 60 * 60 * 1000; // 6 hours
 
     let remainingMs = AUTO_MINIMIZE_MS;
     let startedAt = 0;
@@ -677,7 +679,34 @@ const WA_DEV = `${PROMO_WA_BASE}?text=${encodeURIComponent(
     let paused = false;
     let autoTimerActive = false;
 
-    const setState = (state: "hidden" | "expanded" | "minimized") => {
+    const readLastShown = () => {
+      try {
+        const localVal = window.localStorage.getItem(STORAGE_KEY);
+        if (localVal) return Number(localVal) || 0;
+      } catch {}
+      try {
+        const sessionVal = window.sessionStorage.getItem(STORAGE_KEY);
+        if (sessionVal) return Number(sessionVal) || 0;
+      } catch {}
+      return 0;
+    };
+
+    const markSeen = () => {
+      const now = String(Date.now());
+      try {
+        window.localStorage.setItem(STORAGE_KEY, now);
+      } catch {}
+      try {
+        window.sessionStorage.setItem(STORAGE_KEY, now);
+      } catch {}
+    };
+
+    const hasSeenRecently = () => {
+      const last = readLastShown();
+      return last > 0 && Date.now() - last < COOLDOWN_MS;
+    };
+
+    const setState = (state) => {
       widget.setAttribute("data-state", state);
       launcher.setAttribute("aria-expanded", state === "expanded" ? "true" : "false");
     };
@@ -693,7 +722,7 @@ const WA_DEV = `${PROMO_WA_BASE}?text=${encodeURIComponent(
       }
     };
 
-    const tick = (now: number) => {
+    const tick = (now) => {
       if (!autoTimerActive) return;
       if (!paused) {
         const elapsed = now - startedAt;
@@ -703,6 +732,7 @@ const WA_DEV = `${PROMO_WA_BASE}?text=${encodeURIComponent(
         }
         if (left <= 0) {
           stopCountdown();
+          markSeen();
           setState("minimized");
           return;
         }
@@ -743,10 +773,18 @@ const WA_DEV = `${PROMO_WA_BASE}?text=${encodeURIComponent(
     card.addEventListener("focusout", resumeCountdown);
     card.addEventListener("touchstart", pauseCountdown, { passive: true });
 
-    // Minimize manually
+    // Minimize manually and remember across pages
     minBtn.addEventListener("click", () => {
       stopCountdown();
+      markSeen();
       setState("minimized");
+    });
+
+    // Clicking any WhatsApp action inside the card also marks it seen
+    card.querySelectorAll('a[data-promo-link="true"]').forEach((link) => {
+      link.addEventListener("click", () => {
+        markSeen();
+      });
     });
 
     // Re-expand from floating icon (stays open until user minimizes or clicks outside)
@@ -759,6 +797,7 @@ const WA_DEV = `${PROMO_WA_BASE}?text=${encodeURIComponent(
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape" && widget.getAttribute("data-state") === "expanded") {
         stopCountdown();
+        markSeen();
         setState("minimized");
       }
     });
@@ -768,16 +807,22 @@ const WA_DEV = `${PROMO_WA_BASE}?text=${encodeURIComponent(
       if (
         !autoTimerActive &&
         widget.getAttribute("data-state") === "expanded" &&
-        !widget.contains(event.target as Node)
+        !widget.contains(event.target)
       ) {
         setState("minimized");
       }
     });
 
-    // Initial entrance on every page visit, then smooth auto-minimize into floating icon
-    window.setTimeout(() => {
-      setState("expanded");
-      startCountdown();
-    }, SHOW_DELAY_MS);
+    // Smart initial state: show expanded once per visit window, stay minimized across subsequent pages
+    if (hasSeenRecently()) {
+      stopCountdown();
+      setState("minimized");
+    } else {
+      window.setTimeout(() => {
+        setState("expanded");
+        markSeen();
+        startCountdown();
+      }, SHOW_DELAY_MS);
+    }
   })();
 </script>
