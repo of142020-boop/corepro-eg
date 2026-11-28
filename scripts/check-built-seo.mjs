@@ -34,7 +34,8 @@ for (const [route, page] of pages) {
   for (const staleImage of ['/images/home/hero.webp', 'sharikat-kas-kharsana', '/images/core/sanayeh-core-egypt.webp', '/images/saw/mokawel-kas-kharsana.webp', '/images/wire/wire-takteaa-kharsana.webp']) {
     if (html.includes(staleImage)) fail(route, `Image still contains obsolete phone: ${staleImage}`);
   }
-  if (html.includes('01055550195')) fail(route, 'Obsolete phone remains in HTML');
+  const htmlWithoutPromo = html.replace(/<aside\b[^>]*\bid=["']?cp-promo-widget["']?[^>]*>[\s\S]*?<\/aside>/gi, '');
+  if (htmlWithoutPromo.includes('01055550195')) fail(route, 'Obsolete phone remains in HTML');
   const titles = nodes.filter(n => n.tagName === 'title');
   const headings = nodes.filter(n => n.tagName === 'h1');
   const descriptions = nodes.filter(n => n.tagName === 'meta' && attr(n, 'name') === 'description');
@@ -84,6 +85,7 @@ for (const [route, page] of pages) {
   }
   const dedicated = route === '/hoods' ? '201015218216' : ['/concrete-cutting-alexandria', '/hoods-blowers-alexandria'].includes(route) ? '201094496839' : null;
   if (dedicated) for (const link of nodes.filter(n => n.tagName === 'a')) {
+    if (attr(link, 'data-promo-link') === 'true') continue;
     const href = attr(link, 'href');
     if (href.startsWith('https://wa.me/') && new URL(href).pathname !== `/${dedicated}`) fail(route, `wrong dedicated WhatsApp link: ${href}`);
   }

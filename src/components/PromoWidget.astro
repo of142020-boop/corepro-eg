@@ -1,0 +1,783 @@
+---
+const PROMO_PHONE = "01055550195";
+const PROMO_WA_BASE = "https://wa.me/201055550195";
+const WA_GENERAL = `${PROMO_WA_BASE}?text=${encodeURIComponent(
+  "مرحباً، أرغب في التواصل بخصوص عرض إعلاناتي على الموقع أو برمجة موقع مشابه."
+)}`;
+const WA_ADS = `${PROMO_WA_BASE}?text=${encodeURIComponent(
+  "مرحباً، أرغب في الاستفسار عن عرض إعلاناتي على موقعكم."
+)}`;
+const WA_DEV = `${PROMO_WA_BASE}?text=${encodeURIComponent(
+  "مرحباً، أرغب في الاستفسار عن برمجة وتصميم موقع احترافي مشابه لموقعكم."
+)}`;
+---
+
+<aside
+  id="cp-promo-widget"
+  class="cp-promo"
+  data-promo-widget="true"
+  data-state="hidden"
+  dir="rtl"
+  aria-label="الإعلان على الموقع أو برمجة موقع مشابه"
+>
+  <!-- Expanded Professional Banner Card -->
+  <div
+    id="cp-promo-card"
+    class="cp-promo-card"
+    role="region"
+    aria-label="لافتة الإعلان وتطوير المواقع"
+  >
+    <div class="cp-promo-topline" aria-hidden="true"></div>
+    <div class="cp-promo-glow cp-promo-glow-1" aria-hidden="true"></div>
+    <div class="cp-promo-glow cp-promo-glow-2" aria-hidden="true"></div>
+
+    <div class="cp-promo-inner">
+      <div class="cp-promo-head">
+        <span class="cp-promo-pill">
+          <span class="cp-promo-dot" aria-hidden="true"></span>
+          إعلانات &bull; تطوير مواقع
+        </span>
+
+        <button
+          id="cp-promo-minimize"
+          type="button"
+          class="cp-promo-min-btn"
+          aria-label="تصغير اللافتة إلى أيقونة عائمة"
+          title="تصغير إلى أيقونة"
+        >
+          <svg
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </button>
+      </div>
+
+      <div class="cp-promo-body">
+        <p class="cp-promo-title">
+          أعلن على موقعنا أو اطلب
+          <span>موقعاً مماثلاً</span>
+        </p>
+        <p class="cp-promo-desc">
+          اعرض إعلاناتك أمام زوار مهتمين يومياً، أو امتلك موقعاً احترافياً سريعاً ومتصدراً لنتائج البحث.
+        </p>
+      </div>
+
+      <div class="cp-promo-chips">
+        <a
+          href={WA_ADS}
+          target="_blank"
+          rel="noopener noreferrer"
+          data-promo-link="true"
+          class="cp-promo-chip"
+        >
+          <svg
+            width="15"
+            height="15"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.1"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="m3 11 18-5v12L3 14v-3z"></path>
+            <path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"></path>
+          </svg>
+          <span>عرض إعلاناتك</span>
+        </a>
+
+        <a
+          href={WA_DEV}
+          target="_blank"
+          rel="noopener noreferrer"
+          data-promo-link="true"
+          class="cp-promo-chip"
+        >
+          <svg
+            width="15"
+            height="15"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.1"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <polyline points="16 18 22 12 16 6"></polyline>
+            <polyline points="8 6 2 12 8 18"></polyline>
+          </svg>
+          <span>برمجة موقع مشابه</span>
+        </a>
+      </div>
+
+      <a
+        href={WA_GENERAL}
+        target="_blank"
+        rel="noopener noreferrer"
+        data-promo-link="true"
+        class="cp-promo-cta"
+        aria-label={`تواصل معنا واتساب على الرقم ${PROMO_PHONE}`}
+      >
+        <span class="cp-promo-cta-main">
+          <svg
+            width="19"
+            height="19"
+            viewBox="0 0 32 32"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <path
+              d="M16.01 3.2c-7.07 0-12.8 5.73-12.8 12.8 0 2.26.59 4.46 1.71 6.4L3.1 28.9l6.67-1.75a12.74 12.74 0 0 0 6.24 1.63h.01c7.06 0 12.8-5.73 12.8-12.79 0-3.42-1.33-6.63-3.75-9.05A12.72 12.72 0 0 0 16.01 3.2Zm0 23.42h-.01a10.6 10.6 0 0 1-5.4-1.48l-.39-.23-3.96 1.04 1.06-3.86-.25-.4a10.56 10.56 0 0 1-1.63-5.68c0-5.86 4.77-10.63 10.64-10.63 2.84 0 5.51 1.11 7.51 3.12a10.55 10.55 0 0 1 3.11 7.52c0 5.86-4.77 10.6-10.68 10.6Zm5.83-7.95c-.32-.16-1.89-.93-2.18-1.04-.29-.11-.5-.16-.72.16-.21.32-.82 1.04-1.01 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.9-1.78-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.72-1.73-.98-2.37-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.12 1.09-1.12 2.66s1.15 3.09 1.31 3.3c.16.21 2.26 3.45 5.47 4.83.76.33 1.36.53 1.82.68.76.24 1.46.21 2.01.13.61-.09 1.89-.77 2.16-1.52.27-.75.27-1.39.19-1.52-.08-.13-.29-.21-.61-.37Z"
+            ></path>
+          </svg>
+          <span>تواصل واتساب</span>
+        </span>
+        <span class="cp-promo-phone"><bdi dir="ltr">{PROMO_PHONE}</bdi></span>
+      </a>
+    </div>
+
+    <div class="cp-promo-progress" aria-hidden="true">
+      <div id="cp-promo-progress-bar" class="cp-promo-progress-bar"></div>
+    </div>
+  </div>
+
+  <!-- Minimized Floating Launcher Icon -->
+  <button
+    id="cp-promo-launcher"
+    type="button"
+    class="cp-promo-launcher"
+    aria-label="فتح نافذة الإعلان وتطوير المواقع - واتساب 01055550195"
+    aria-expanded="false"
+    aria-controls="cp-promo-card"
+  >
+    <span class="cp-promo-ring" aria-hidden="true"></span>
+    <span class="cp-promo-badge" aria-hidden="true">إعلان</span>
+    <svg
+      width="24"
+      height="24"
+      viewBox="0 0 32 32"
+      fill="currentColor"
+      aria-hidden="true"
+    >
+      <path
+        d="M16.01 3.2c-7.07 0-12.8 5.73-12.8 12.8 0 2.26.59 4.46 1.71 6.4L3.1 28.9l6.67-1.75a12.74 12.74 0 0 0 6.24 1.63h.01c7.06 0 12.8-5.73 12.8-12.79 0-3.42-1.33-6.63-3.75-9.05A12.72 12.72 0 0 0 16.01 3.2Zm0 23.42h-.01a10.6 10.6 0 0 1-5.4-1.48l-.39-.23-3.96 1.04 1.06-3.86-.25-.4a10.56 10.56 0 0 1-1.63-5.68c0-5.86 4.77-10.63 10.64-10.63 2.84 0 5.51 1.11 7.51 3.12a10.55 10.55 0 0 1 3.11 7.52c0 5.86-4.77 10.6-10.68 10.6Zm5.83-7.95c-.32-.16-1.89-.93-2.18-1.04-.29-.11-.5-.16-.72.16-.21.32-.82 1.04-1.01 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.9-1.78-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.72-1.73-.98-2.37-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.12 1.09-1.12 2.66s1.15 3.09 1.31 3.3c.16.21 2.26 3.45 5.47 4.83.76.33 1.36.53 1.82.68.76.24 1.46.21 2.01.13.61-.09 1.89-.77 2.16-1.52.27-.75.27-1.39.19-1.52-.08-.13-.29-.21-.61-.37Z"
+      ></path>
+    </svg>
+    <span class="cp-promo-tooltip" aria-hidden="true">
+      <strong>أعلن معنا أو اطلب موقعاً مشابهاً</strong>
+      <small><bdi dir="ltr">{PROMO_PHONE}</bdi></small>
+    </span>
+  </button>
+</aside>
+
+<style>
+  .cp-promo {
+    position: fixed;
+    left: 24px;
+    bottom: 24px;
+    z-index: 55;
+    pointer-events: none;
+    font-family: "Cairo", sans-serif;
+  }
+
+  /* Expanded Executive Banner Card */
+  .cp-promo-card {
+    position: relative;
+    width: 344px;
+    max-width: calc(100vw - 24px);
+    border-radius: 20px;
+    overflow: hidden;
+    background: linear-gradient(
+      155deg,
+      rgba(15, 23, 42, 0.97) 0%,
+      rgba(11, 18, 34, 0.98) 58%,
+      rgba(8, 28, 42, 0.98) 100%
+    );
+    border: 1px solid rgba(148, 163, 184, 0.24);
+    box-shadow:
+      0 24px 60px rgba(2, 6, 23, 0.42),
+      0 6px 18px rgba(2, 6, 23, 0.24),
+      inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    color: #f8fafc;
+    transform-origin: bottom left;
+    opacity: 0;
+    transform: translateY(22px) scale(0.84);
+    pointer-events: none;
+    transition:
+      transform 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+      opacity 0.34s ease;
+    will-change: transform, opacity;
+  }
+
+  .cp-promo[data-state="expanded"] .cp-promo-card {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    pointer-events: auto;
+  }
+
+  .cp-promo[data-state="minimized"] .cp-promo-card {
+    opacity: 0;
+    transform: translate(-12px, 20px) scale(0.26);
+    pointer-events: none;
+  }
+
+  .cp-promo-topline {
+    height: 3px;
+    width: 100%;
+    background: linear-gradient(90deg, #25d366 0%, #0ea5e9 52%, #f97316 100%);
+  }
+
+  .cp-promo-glow {
+    position: absolute;
+    border-radius: 999px;
+    pointer-events: none;
+    filter: blur(28px);
+    opacity: 0.22;
+  }
+
+  .cp-promo-glow-1 {
+    width: 140px;
+    height: 140px;
+    top: -54px;
+    left: -34px;
+    background: #0ea5e9;
+  }
+
+  .cp-promo-glow-2 {
+    width: 130px;
+    height: 130px;
+    bottom: -48px;
+    right: -30px;
+    background: #25d366;
+  }
+
+  .cp-promo-inner {
+    position: relative;
+    z-index: 1;
+    padding: 15px 16px 16px;
+  }
+
+  .cp-promo-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 11px;
+  }
+
+  .cp-promo-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: #bae6fd;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.1px;
+  }
+
+  .cp-promo-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 999px;
+    background: #25d366;
+    box-shadow: 0 0 0 4px rgba(37, 211, 102, 0.22);
+    flex-shrink: 0;
+  }
+
+  .cp-promo-min-btn {
+    width: 30px;
+    height: 30px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(255, 255, 255, 0.06);
+    color: #cbd5e1;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    transition:
+      background 0.2s ease,
+      color 0.2s ease,
+      transform 0.2s ease;
+  }
+
+  .cp-promo-min-btn:hover {
+    background: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+    transform: translateY(1px);
+  }
+
+  .cp-promo-body {
+    margin-bottom: 12px;
+  }
+
+  .cp-promo-title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 900;
+    line-height: 1.55;
+    color: #ffffff;
+  }
+
+  .cp-promo-title span {
+    background: linear-gradient(90deg, #38bdf8, #4ade80);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .cp-promo-desc {
+    margin: 5px 0 0;
+    font-size: 12.5px;
+    line-height: 1.75;
+    color: #cbd5e1;
+  }
+
+  .cp-promo-chips {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+
+  .cp-promo-chip {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 10px;
+    border-radius: 11px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    color: #e2e8f0;
+    font-size: 11.5px;
+    font-weight: 800;
+    text-decoration: none;
+    transition:
+      background 0.2s ease,
+      border-color 0.2s ease,
+      transform 0.2s ease,
+      color 0.2s ease;
+  }
+
+  .cp-promo-chip svg {
+    color: #38bdf8;
+    flex-shrink: 0;
+  }
+
+  .cp-promo-chip:hover {
+    background: rgba(14, 165, 233, 0.16);
+    border-color: rgba(56, 189, 248, 0.45);
+    color: #ffffff;
+    transform: translateY(-1px);
+  }
+
+  .cp-promo-cta {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+    padding: 10px 13px;
+    border-radius: 13px;
+    background: linear-gradient(135deg, #25d366 0%, #16a34a 100%);
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 900;
+    box-shadow:
+      0 10px 26px rgba(22, 163, 74, 0.34),
+      inset 0 1px 0 rgba(255, 255, 255, 0.24);
+    overflow: hidden;
+    transition:
+      transform 0.2s ease,
+      box-shadow 0.2s ease,
+      filter 0.2s ease;
+  }
+
+  .cp-promo-cta::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      110deg,
+      transparent 30%,
+      rgba(255, 255, 255, 0.26) 50%,
+      transparent 70%
+    );
+    transform: translateX(120%);
+    transition: transform 0.65s ease;
+  }
+
+  .cp-promo-cta:hover {
+    transform: translateY(-1.5px);
+    box-shadow: 0 14px 32px rgba(22, 163, 74, 0.45);
+    filter: brightness(1.03);
+  }
+
+  .cp-promo-cta:hover::after {
+    transform: translateX(-120%);
+  }
+
+  .cp-promo-cta-main {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .cp-promo-phone {
+    padding: 3px 9px;
+    border-radius: 9px;
+    background: rgba(2, 6, 23, 0.22);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 12.5px;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+    color: #ffffff;
+  }
+
+  /* Auto-minimize countdown progress bar */
+  .cp-promo-progress {
+    height: 3px;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.08);
+    overflow: hidden;
+  }
+
+  .cp-promo-progress.is-hidden {
+    display: none;
+  }
+
+  .cp-promo-progress-bar {
+    height: 100%;
+    width: 100%;
+    transform-origin: right center;
+    background: linear-gradient(90deg, #25d366, #38bdf8);
+    transform: scaleX(1);
+  }
+
+  /* Minimized Floating WhatsApp-style Launcher */
+  .cp-promo-launcher {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 54px;
+    height: 54px;
+    border-radius: 999px;
+    border: 2px solid rgba(255, 255, 255, 0.28);
+    background: linear-gradient(135deg, #25d366 0%, #16a34a 68%, #0d9488 100%);
+    color: #ffffff;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    box-shadow:
+      0 14px 36px rgba(22, 163, 74, 0.42),
+      0 4px 12px rgba(2, 6, 23, 0.24);
+    opacity: 0;
+    transform: scale(0.45);
+    pointer-events: none;
+    transition:
+      transform 0.44s cubic-bezier(0.22, 1, 0.36, 1),
+      opacity 0.28s ease,
+      box-shadow 0.22s ease;
+    will-change: transform, opacity;
+  }
+
+  .cp-promo[data-state="minimized"] .cp-promo-launcher {
+    opacity: 1;
+    transform: scale(1);
+    pointer-events: auto;
+  }
+
+  .cp-promo[data-state="minimized"] .cp-promo-launcher:hover {
+    transform: scale(1.07);
+    box-shadow:
+      0 18px 42px rgba(22, 163, 74, 0.52),
+      0 6px 16px rgba(2, 6, 23, 0.28);
+  }
+
+  .cp-promo[data-state="minimized"] .cp-promo-launcher:active {
+    transform: scale(0.96);
+  }
+
+  .cp-promo-ring {
+    position: absolute;
+    inset: -4px;
+    border-radius: 999px;
+    border: 2px solid rgba(37, 211, 102, 0.55);
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .cp-promo[data-state="minimized"] .cp-promo-ring {
+    animation: cpPromoPulse 2.6s cubic-bezier(0.2, 0.7, 0.4, 1) infinite;
+  }
+
+  .cp-promo-badge {
+    position: absolute;
+    top: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 1px 7px;
+    border-radius: 999px;
+    background: #0f172a;
+    border: 1px solid rgba(56, 189, 248, 0.55);
+    color: #f8fafc;
+    font-size: 9.5px;
+    font-weight: 900;
+    line-height: 1.5;
+    white-space: nowrap;
+    box-shadow: 0 4px 12px rgba(2, 6, 23, 0.35);
+    pointer-events: none;
+  }
+
+  .cp-promo-tooltip {
+    position: absolute;
+    left: 64px;
+    top: 50%;
+    transform: translateY(-50%) translateX(-6px);
+    padding: 8px 12px;
+    border-radius: 12px;
+    background: rgba(15, 23, 42, 0.96);
+    border: 1px solid rgba(148, 163, 184, 0.24);
+    box-shadow: 0 14px 36px rgba(2, 6, 23, 0.32);
+    color: #ffffff;
+    white-space: nowrap;
+    text-align: right;
+    opacity: 0;
+    pointer-events: none;
+    transition:
+      opacity 0.22s ease,
+      transform 0.22s ease;
+  }
+
+  .cp-promo-tooltip strong {
+    display: block;
+    font-size: 12px;
+    font-weight: 800;
+    line-height: 1.5;
+  }
+
+  .cp-promo-tooltip small {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    color: #4ade80;
+    line-height: 1.4;
+  }
+
+  .cp-promo-launcher:hover .cp-promo-tooltip,
+  .cp-promo-launcher:focus-visible .cp-promo-tooltip {
+    opacity: 1;
+    transform: translateY(-50%) translateX(0);
+  }
+
+  @keyframes cpPromoPulse {
+    0% {
+      transform: scale(0.96);
+      opacity: 0.72;
+    }
+    70% {
+      transform: scale(1.36);
+      opacity: 0;
+    }
+    100% {
+      transform: scale(1.36);
+      opacity: 0;
+    }
+  }
+
+  /* Mobile layout: cleanly above the sticky contact bar, symmetric with ScrollToTop */
+  @media (max-width: 767px) {
+    .cp-promo {
+      left: 16px;
+      bottom: 96px;
+    }
+
+    .cp-promo[data-state="expanded"] {
+      right: 12px;
+      left: 12px;
+      bottom: 88px;
+    }
+
+    .cp-promo-card {
+      width: 100%;
+      max-width: 370px;
+      margin-inline: auto;
+      border-radius: 18px;
+    }
+
+    .cp-promo-inner {
+      padding: 13px 14px 14px;
+    }
+
+    .cp-promo-title {
+      font-size: 15px;
+    }
+
+    .cp-promo-desc {
+      font-size: 12px;
+    }
+
+    .cp-promo-launcher {
+      width: 48px;
+      height: 48px;
+    }
+
+    .cp-promo-tooltip {
+      display: none;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .cp-promo-card,
+    .cp-promo-launcher,
+    .cp-promo-ring,
+    .cp-promo-cta::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+</style>
+
+<script>
+  (() => {
+    const widget = document.getElementById("cp-promo-widget");
+    const card = document.getElementById("cp-promo-card");
+    const minBtn = document.getElementById("cp-promo-minimize");
+    const launcher = document.getElementById("cp-promo-launcher");
+    const progressBar = document.getElementById("cp-promo-progress-bar");
+    const progressWrap = progressBar?.parentElement;
+
+    if (!widget || !card || !minBtn || !launcher) return;
+
+    const SHOW_DELAY_MS = 1000;
+    const AUTO_MINIMIZE_MS = 9000;
+
+    let remainingMs = AUTO_MINIMIZE_MS;
+    let startedAt = 0;
+    let rafId = 0;
+    let paused = false;
+    let autoTimerActive = false;
+
+    const setState = (state: "hidden" | "expanded" | "minimized") => {
+      widget.setAttribute("data-state", state);
+      launcher.setAttribute("aria-expanded", state === "expanded" ? "true" : "false");
+    };
+
+    const stopCountdown = () => {
+      autoTimerActive = false;
+      if (rafId) {
+        cancelAnimationFrame(rafId);
+        rafId = 0;
+      }
+      if (progressWrap) {
+        progressWrap.classList.add("is-hidden");
+      }
+    };
+
+    const tick = (now: number) => {
+      if (!autoTimerActive) return;
+      if (!paused) {
+        const elapsed = now - startedAt;
+        const left = Math.max(0, remainingMs - elapsed);
+        if (progressBar) {
+          progressBar.style.transform = `scaleX(${left / AUTO_MINIMIZE_MS})`;
+        }
+        if (left <= 0) {
+          stopCountdown();
+          setState("minimized");
+          return;
+        }
+      }
+      rafId = requestAnimationFrame(tick);
+    };
+
+    const startCountdown = () => {
+      remainingMs = AUTO_MINIMIZE_MS;
+      startedAt = performance.now();
+      paused = false;
+      autoTimerActive = true;
+      if (progressWrap) {
+        progressWrap.classList.remove("is-hidden");
+      }
+      if (progressBar) {
+        progressBar.style.transform = "scaleX(1)";
+      }
+      rafId = requestAnimationFrame(tick);
+    };
+
+    const pauseCountdown = () => {
+      if (!autoTimerActive || paused) return;
+      remainingMs = Math.max(0, remainingMs - (performance.now() - startedAt));
+      paused = true;
+    };
+
+    const resumeCountdown = () => {
+      if (!autoTimerActive || !paused) return;
+      startedAt = performance.now();
+      paused = false;
+    };
+
+    // Pause auto-minimize while visitor hovers or interacts with the banner
+    card.addEventListener("mouseenter", pauseCountdown);
+    card.addEventListener("mouseleave", resumeCountdown);
+    card.addEventListener("focusin", pauseCountdown);
+    card.addEventListener("focusout", resumeCountdown);
+    card.addEventListener("touchstart", pauseCountdown, { passive: true });
+
+    // Minimize manually
+    minBtn.addEventListener("click", () => {
+      stopCountdown();
+      setState("minimized");
+    });
+
+    // Re-expand from floating icon (stays open until user minimizes or clicks outside)
+    launcher.addEventListener("click", () => {
+      stopCountdown();
+      setState("expanded");
+    });
+
+    // Escape key minimizes when open
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && widget.getAttribute("data-state") === "expanded") {
+        stopCountdown();
+        setState("minimized");
+      }
+    });
+
+    // Click outside minimizes only after user manually re-opened it
+    document.addEventListener("click", (event) => {
+      if (
+        !autoTimerActive &&
+        widget.getAttribute("data-state") === "expanded" &&
+        !widget.contains(event.target as Node)
+      ) {
+        setState("minimized");
+      }
+    });
+
+    // Initial entrance on every page visit, then smooth auto-minimize into floating icon
+    window.setTimeout(() => {
+      setState("expanded");
+      startCountdown();
+    }, SHOW_DELAY_MS);
+  })();
+</script>
