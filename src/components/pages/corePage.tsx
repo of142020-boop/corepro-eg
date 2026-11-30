@@ -198,6 +198,18 @@ export default function CorePage() {
  </p>
  </div>
 
+ <p className="mt-5 rounded-xl border border-sky-200 bg-sky-50 p-4 text-sm leading-7 text-slate-700">
+ مشروعك في الإسكندرية؟ راجع{' '}
+ <a href="/concrete-cutting-alexandria" className="font-bold text-sky-800 underline">
+ صنايعي كور وقص وتخريم الخرسانة في الإسكندرية
+ </a>{' '}
+ أو{' '}
+ <a href="/hoods-blowers-alexandria" className="font-bold text-sky-800 underline">
+ تركيب وتأسيس الشفاطات والبلاورات بالإسكندرية
+ </a>{' '}
+ لمعرفة التغطية المحلية وطريقة الحجز المباشر.
+ </p>
+
  <div className="mt-8 flex flex-wrap gap-4">
  <Link
  href={REQUEST_WHATSAPP}
