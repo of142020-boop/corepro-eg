@@ -1,111 +1,782 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-
-  <!-- الصفحة الرئيسية -->
   <url>
-    <loc>https://corepro-eg.com/</loc>
+    <loc>https://corepro-eg.com</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/_astro/sanayeh-core.Bl2QgvEQ_100UuQ.webp</image:loc>
+      <image:title>معدات تخريم الخرسانة بالكور</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/_astro/tarkib-shafat-matbakh.BM8beOz2_v5axv.webp</image:loc>
+      <image:title>تأسيس وتركيب شفاط المطبخ</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/about</loc>
     <image:image>
       <image:loc>https://corepro-eg.com/og-image.webp</image:loc>
     </image:image>
   </url>
-
-  <!-- صفحة قص الخرسانة بالمنشار -->
   <url>
-    <loc>https://corepro-eg.com/saw</loc>
+    <loc>https://corepro-eg.com/blog</loc>
     <image:image>
-      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-1.webp</image:loc>
+      <image:loc>https://corepro-eg.com/images/wire/kas-kharsana-wire-1.webp</image:loc>
+      <image:title>استخدام الواير الماسي في تقطيع الكباري الخرسانية بالعلمين الجديدة</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-2.webp</image:loc>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-1.webp</image:loc>
+      <image:title>كيف يتم عمل فتحة سلم داخلي لدوبلكس في الشيخ زايد بدون شروخ؟</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/hero.webp</image:loc>
+      <image:title>ما هي اسعار الفتحه الكور وتكلفة قص الخرسانة في مصر؟</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/hoods/tarkib-shafat-hamam-1.webp</image:loc>
+      <image:title>تركيب شفاط المطبخ ومدخنة الحمام: الحل الأفضل لتهوية منزلك</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/blog/core-work.webp</image:loc>
+      <image:title>أفضل طرق تخريم الخرسانة بالكور لعمل فتحات الغاز والسباكة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/home/saw.webp</image:loc>
+      <image:title>قص الخرسانة وتأسيس الفنادق في شرم الشيخ، مرسى علم، وسفاجا</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/hoods/fani-tarkib-shafat-matbakh.webp</image:loc>
+      <image:title>صنايعي كور لتخريم الغاز وشفاطات المطبخ في طنطا والمحلة الكبرى</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/home/core.webp</image:loc>
+      <image:title>قص الخرسانة وعمل فتحات كور في العين السخنة ومدينة الجلالة</image:title>
     </image:image>
     <image:image>
       <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-3.webp</image:loc>
+      <image:title>قص الخرسانة وتخريم الكور لمصانع دمياط وشرق التفريعة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-1.webp</image:loc>
+      <image:title>تخريم الخرسانة وقص الكباري في بورسعيد والإسماعيلية (مدن القناة)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-3.webp</image:loc>
+      <image:title>تمديدات التكييف المركزي والغاز في كمبوندات الشروق ومدينتي</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-2.webp</image:loc>
+      <image:title>قص الخرسانة للأبراج والعمارات السكنية المرتفعة في المنصورة والدلتا</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-2.webp</image:loc>
+      <image:title>تخريم الخرسانة وتأسيس شبكات الفنادق والقرى السياحية بالغردقة والبحر الأحمر</image:title>
     </image:image>
   </url>
-
-  <!-- صفحة تخريم الكور -->
+  <url>
+    <loc>https://corepro-eg.com/blog/ain-sokhna-galala-core-drilling</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/home/core.webp</image:loc>
+      <image:title>فتحات كور وتأسيس حمامات السباحة في العين السخنة والجلالة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/home/saw.webp</image:loc>
+      <image:title>قص الخرسانة في فنادق شرم الشيخ والبحر الأحمر</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-2.webp</image:loc>
+      <image:title>قص الخرسانة للأبراج في المنصورة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-1.webp</image:loc>
+      <image:title>عمل فتحة سلم داخلي لدوبلكس في الشيخ زايد</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/alamein-bridge-wire-sawing</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/wire/kas-kharsana-wire-1.webp</image:loc>
+      <image:title>تقطيع الركائز الخرسانية بالواير الماسي بمدينة العلمين الجديدة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/hoods/tarkib-shafat-hamam-1.webp</image:loc>
+      <image:title>تجهيزات تهوية وتركيب شفاط المطبخ بمدخنة أو بدون مدخنة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/home/core.webp</image:loc>
+      <image:title>ماكينة كور لتخريم الخرسانة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-3.webp</image:loc>
+      <image:title>استخدام كور دريل تخريم الخرسانة لشبكات الحريق والسباكة</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/alexandria-coastal-concrete-restoration</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-1.webp</image:loc>
+      <image:title>قص جزء متهالك من كابولي خرساني بالإسكندرية</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-2.webp</image:loc>
+      <image:title>منشار قص الخرسانة بمشروعات ميناء بورسعيد</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/best-concrete-cutting-contractor</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/home/saw.webp</image:loc>
+      <image:title>معدات قص الخرسانة بالمنشار الماسي</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/home/core.webp</image:loc>
+      <image:title>ماكينة كور لتخريم الخرسانة</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/best-core-hole-technician</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/home/core.webp</image:loc>
+      <image:title>ماكينة كور لتخريم الخرسانة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/home/saw.webp</image:loc>
+      <image:title>معدات قص الخرسانة بالمنشار الماسي</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/chimney-vs-carbon-filter-hood</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/hoods/tarkib-shafat-hamam-1.webp</image:loc>
+      <image:title>تجهيزات تهوية وتركيب شفاط المطبخ بمدخنة أو بدون مدخنة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/wire/kas-kharsana-wire-1.webp</image:loc>
+      <image:title>تقطيع الركائز الخرسانية بالواير الماسي بمدينة العلمين الجديدة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/home/core.webp</image:loc>
+      <image:title>ماكينة كور لتخريم الخرسانة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-3.webp</image:loc>
+      <image:title>استخدام كور دريل تخريم الخرسانة لشبكات الحريق والسباكة</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/core-drilling-guide</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/blog/core-work.webp</image:loc>
+      <image:title>ماكينة تخريم الخرسانة بالكور الاحترافية</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-2.webp</image:loc>
+      <image:title>عمل فتحات بالكور لتأسيس وتعديل مباني القرى السياحية</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-1.webp</image:loc>
+      <image:title>عمل فتحات كور لأنظمة الحريق في مول بالعاصمة الإدارية</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/core-drilling-mep-hvac</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-3.webp</image:loc>
+      <image:title>استخدام كور دريل تخريم الخرسانة لشبكات الحريق والسباكة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/wire/kas-kharsana-wire-1.webp</image:loc>
+      <image:title>قص الخرسانة بالواير الماسي للكتل المترية</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/core-hole-cutting-prices</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/hero.webp</image:loc>
+      <image:title>أسعار قص الخرسانة وتخريم الكور في مصر</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/wire/kas-kharsana-wire-1.webp</image:loc>
+      <image:title>تقطيع الركائز الخرسانية بالواير الماسي بمدينة العلمين الجديدة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/hoods/tarkib-shafat-hamam-1.webp</image:loc>
+      <image:title>تجهيزات تهوية وتركيب شفاط المطبخ بمدخنة أو بدون مدخنة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/home/core.webp</image:loc>
+      <image:title>ماكينة كور لتخريم الخرسانة</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/damietta-east-port-said-concrete-cutting</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-3.webp</image:loc>
+      <image:title>قص أرضيات خرسانية في مصانع دمياط وشرق التفريعة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-1.webp</image:loc>
+      <image:title>تعديل أرضيات وخرسانات المصانع بمدينة السادات وبرج العرب</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-1.webp</image:loc>
+      <image:title>قص خرسانة وتخريم كور في بورسعيد</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/home/saw.webp</image:loc>
+      <image:title>قص خرسانة مشاريع صعيد مصر</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/diamond-wire-sawing-projects</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/wire/kas-kharsana-wire-1.webp</image:loc>
+      <image:title>قص الخرسانة بالواير الماسي للكتل المترية</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-3.webp</image:loc>
+      <image:title>استخدام كور دريل تخريم الخرسانة لشبكات الحريق والسباكة</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/hoods-installation-expert</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/hoods/tarkib-shafat-hamam-1.webp</image:loc>
+      <image:title>فني تركيب شفاط المطبخ وتركيب مداخن</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/hurghada-hotels-core-drilling</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-2.webp</image:loc>
+      <image:title>عمل فتحات بالكور لتأسيس وتعديل مباني القرى السياحية</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-1.webp</image:loc>
+      <image:title>عمل فتحات كور لأنظمة الحريق في مول بالعاصمة الإدارية</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/blog/core-work.webp</image:loc>
+      <image:title>ماكينة تخريم الخرسانة بالكور الاحترافية</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/maadi-wall-cutting-laser</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-2.webp</image:loc>
+      <image:title>عمل باب وتوسعة غرف بمنشار الخرسانة الجداري</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-1.webp</image:loc>
+      <image:title>قص جزء متهالك من كابولي خرساني بالإسكندرية</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/mansoura-delta-concrete-cutting-towers</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-2.webp</image:loc>
+      <image:title>قص الخرسانة للأبراج في المنصورة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/home/saw.webp</image:loc>
+      <image:title>قص الخرسانة في فنادق شرم الشيخ والبحر الأحمر</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/home/core.webp</image:loc>
+      <image:title>فتحات كور وتأسيس حمامات السباحة في العين السخنة والجلالة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-1.webp</image:loc>
+      <image:title>عمل فتحة سلم داخلي لدوبلكس في الشيخ زايد</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/nasr-city-kitchen-hoods-core</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/hoods/tarkib-shafat-hamam-1.webp</image:loc>
+      <image:title>عمل فتحة شفاط بالكور الألماظ مع سحب المياه</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/natrual-gas-holes-core-drill</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-1.webp</image:loc>
+      <image:title>عمل شنيشة غاز وتخريم سباكة بالكور الألماظ</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/wire/kas-kharsana-wire-1.webp</image:loc>
+      <image:title>تقطيع الركائز الخرسانية بالواير الماسي بمدينة العلمين الجديدة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/hoods/tarkib-shafat-hamam-1.webp</image:loc>
+      <image:title>تجهيزات تهوية وتركيب شفاط المطبخ بمدخنة أو بدون مدخنة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/home/core.webp</image:loc>
+      <image:title>ماكينة كور لتخريم الخرسانة</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/new-cairo-concrete-contractor</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-2.webp</image:loc>
+      <image:title>مقاول قص خرسانة فى التجمع الخامس</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/wire/kas-kharsana-wire-1.webp</image:loc>
+      <image:title>تقطيع الركائز الخرسانية بالواير الماسي بمدينة العلمين الجديدة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/hoods/tarkib-shafat-hamam-1.webp</image:loc>
+      <image:title>تجهيزات تهوية وتركيب شفاط المطبخ بمدخنة أو بدون مدخنة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/home/core.webp</image:loc>
+      <image:title>ماكينة كور لتخريم الخرسانة</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/new-capital-mep-core-drilling</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-1.webp</image:loc>
+      <image:title>عمل فتحات كور لأنظمة الحريق في مول بالعاصمة الإدارية</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-2.webp</image:loc>
+      <image:title>عمل فتحات بالكور لتأسيس وتعديل مباني القرى السياحية</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/blog/core-work.webp</image:loc>
+      <image:title>ماكينة تخريم الخرسانة بالكور الاحترافية</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/october-factory-floor-cutting</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-1.webp</image:loc>
+      <image:title>قص أرضية خرسانية في مصنع بـ 6 أكتوبر لتثبيت القواعد</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-2.webp</image:loc>
+      <image:title>منشار قص الخرسانة بمشروعات ميناء بورسعيد</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/opening-walls-safely</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-1.webp</image:loc>
+      <image:title>فتح باب في جدار باستخدام مقص الخرسانة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/home/saw.webp</image:loc>
+      <image:title>قص الخرسانة في فنادق شرم الشيخ والبحر الأحمر</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/home/core.webp</image:loc>
+      <image:title>فتحات كور وتأسيس حمامات السباحة في العين السخنة والجلالة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-2.webp</image:loc>
+      <image:title>قص الخرسانة للأبراج في المنصورة</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/port-said-ismailia-concrete-core</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-1.webp</image:loc>
+      <image:title>قص خرسانة وتخريم كور في بورسعيد</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-1.webp</image:loc>
+      <image:title>تعديل أرضيات وخرسانات المصانع بمدينة السادات وبرج العرب</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-3.webp</image:loc>
+      <image:title>قص أرضيات خرسانية في مصانع دمياط وشرق التفريعة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/home/saw.webp</image:loc>
+      <image:title>قص خرسانة مشاريع صعيد مصر</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/sadat-borg-el-arab-industrial-concrete</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-1.webp</image:loc>
+      <image:title>تعديل أرضيات وخرسانات المصانع بمدينة السادات وبرج العرب</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-3.webp</image:loc>
+      <image:title>قص أرضيات خرسانية في مصانع دمياط وشرق التفريعة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-1.webp</image:loc>
+      <image:title>قص خرسانة وتخريم كور في بورسعيد</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/home/saw.webp</image:loc>
+      <image:title>قص خرسانة مشاريع صعيد مصر</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/sharm-marsa-alam-safaga-concrete-core</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/home/saw.webp</image:loc>
+      <image:title>قص الخرسانة في فنادق شرم الشيخ والبحر الأحمر</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/home/core.webp</image:loc>
+      <image:title>فتحات كور وتأسيس حمامات السباحة في العين السخنة والجلالة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-2.webp</image:loc>
+      <image:title>قص الخرسانة للأبراج في المنصورة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-1.webp</image:loc>
+      <image:title>عمل فتحة سلم داخلي لدوبلكس في الشيخ زايد</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/shorouk-madinaty-mep-core-holes</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-3.webp</image:loc>
+      <image:title>تمديدات الغاز والتكييف بالكور في الشروق ومدينتي</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/hoods/fani-tarkib-shafat-matbakh.webp</image:loc>
+      <image:title>تخريم شفاطات وغاز بكور دريل في طنطا والمحلة</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/slab-saw-duplex-stairs</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-2.webp</image:loc>
+      <image:title>قص سقف خرسانة لعمل سلم داخلي ومصاعد</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/home/saw.webp</image:loc>
+      <image:title>قص الخرسانة في فنادق شرم الشيخ والبحر الأحمر</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/home/core.webp</image:loc>
+      <image:title>فتحات كور وتأسيس حمامات السباحة في العين السخنة والجلالة</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/suez-canal-ports-concrete-cutting</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-2.webp</image:loc>
+      <image:title>منشار قص الخرسانة بمشروعات ميناء بورسعيد</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-1.webp</image:loc>
+      <image:title>قص جزء متهالك من كابولي خرساني بالإسكندرية</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/tagamoa-swimming-pool-core-drill</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-2.webp</image:loc>
+      <image:title>عمل فتحات كور لمواسير حمانات السباحة بالتجمع الخامس</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-1.webp</image:loc>
+      <image:title>عمل فتحات كور لأنظمة الحريق في مول بالعاصمة الإدارية</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/blog/core-work.webp</image:loc>
+      <image:title>ماكينة تخريم الخرسانة بالكور الاحترافية</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/tanta-mahalla-concrete-cutting</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/hoods/fani-tarkib-shafat-matbakh.webp</image:loc>
+      <image:title>تخريم شفاطات وغاز بكور دريل في طنطا والمحلة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-3.webp</image:loc>
+      <image:title>تمديدات الغاز والتكييف بالكور في الشروق ومدينتي</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/upper-egypt-assiut-infrastructure-core</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/home/saw.webp</image:loc>
+      <image:title>قص خرسانة مشاريع صعيد مصر</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-1.webp</image:loc>
+      <image:title>تعديل أرضيات وخرسانات المصانع بمدينة السادات وبرج العرب</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-3.webp</image:loc>
+      <image:title>قص أرضيات خرسانية في مصانع دمياط وشرق التفريعة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-1.webp</image:loc>
+      <image:title>قص خرسانة وتخريم كور في بورسعيد</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/blog/zayed-villa-stairs-core-cutting</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-1.webp</image:loc>
+      <image:title>عمل فتحة سلم داخلي لدوبلكس في الشيخ زايد</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/home/saw.webp</image:loc>
+      <image:title>قص الخرسانة في فنادق شرم الشيخ والبحر الأحمر</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/home/core.webp</image:loc>
+      <image:title>فتحات كور وتأسيس حمامات السباحة في العين السخنة والجلالة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-2.webp</image:loc>
+      <image:title>قص الخرسانة للأبراج في المنصورة</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/ceiling-holes</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/og-image.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/concrete-cutting-alexandria</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-1.webp</image:loc>
+      <image:title>قص جدار خرساني بالمنشار الماسي لأعمال التعديلات في الإسكندرية</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/concrete-cutting-assiut</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/wire/kas-kharsana-wire-1.webp</image:loc>
+      <image:title>معدات قص وتخريم الخرسانة للمشروعات والمنشآت في محافظة أسيوط</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/concrete-cutting-giza</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-2.webp</image:loc>
+      <image:title>تخريم جدار خرساني أفقياً بماكينة الكور في عقارات الجيزة</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/concrete-cutting-hurghada</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/projects/ras-gharib/photo_1_2026-06-23_03-45-26.webp</image:loc>
+      <image:title>أعمال قص خرسانة بمشروعات ومنشآت البحر الأحمر والغردقة</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/concrete-cutting-mansoura</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-3.webp</image:loc>
+      <image:title>قص خرسانة مسلحة بالمنشار الماسي لأبراج ومشروعات المنصورة والدقهلية</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/concrete-cutting-marsa-alam</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-2.webp</image:loc>
+      <image:title>تخريم الخرسانة بالكور لتمديدات الفنادق والمنشآت في مرسى علم</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/concrete-cutting-minya</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/projects/minya-elevator/cover.webp</image:loc>
+      <image:title>مشروع توسعة فتحات أبواب المصاعد بالمنشار الماسي والكور في المنيا</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/concrete-cutting-new-capital</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-3.webp</image:loc>
+      <image:title>فتحات كور متجاورة ومنظمة في بلاطة خرسانية بمواقع العاصمة الإدارية</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/concrete-cutting-october</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-2.webp</image:loc>
+      <image:title>قص خرسانة بالمنشار الماسي لمشروعات ومصانع 6 أكتوبر والشيخ زايد</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/concrete-cutting-port-said-ismailia</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/projects/port-said/photo_21_2026-06-23_03-12-45.webp</image:loc>
+      <image:title>مشروع قص سور خرساني سميك بالواير الماسي في ميناء بورسعيد</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/concrete-cutting-safaga</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/wire/kas-kharsana-wire-2.webp</image:loc>
+      <image:title>قص خرسانة سميكة بالواير الماسي للمنشآت والمشروعات في سفاجا</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/concrete-cutting-sokhna</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-1.webp</image:loc>
+      <image:title>تخريم الخرسانة بالكور لمشروعات وقرى العين السخنة ومدينة الجلالة</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/concrete-cutting-tagamoa</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-1.webp</image:loc>
+      <image:title>ماكينة تخريم كور لعمل فتحات التكييف والسباكة في فيلات التجمع الخامس</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/contractor</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/og-image.webp</image:loc>
+    </image:image>
+  </url>
   <url>
     <loc>https://corepro-eg.com/core</loc>
     <image:image>
       <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-1.webp</image:loc>
+      <image:title>ماكينة كور مثبتة رأسيًا وبنطة ماسية أثناء تخريم أرضية خرسانية</image:title>
     </image:image>
     <image:image>
       <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-2.webp</image:loc>
+      <image:title>ماكينة كور مثبتة أفقيًا لتخريم جدار خرساني</image:title>
     </image:image>
     <image:image>
       <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-3.webp</image:loc>
+      <image:title>فتحات كور متجاورة حول فتحة أكبر في بلاطة خرسانية</image:title>
     </image:image>
   </url>
-
-  <!-- صفحة شفاطات المطابخ بالقاهرة والجيزة -->
+  <url>
+    <loc>https://corepro-eg.com/electrical-holes</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/og-image.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/gas-holes</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/og-image.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/glossary</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/og-image.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/gypsum-holes</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/og-image.webp</image:loc>
+    </image:image>
+  </url>
   <url>
     <loc>https://corepro-eg.com/hoods</loc>
     <image:image>
       <image:loc>https://corepro-eg.com/images/hoods/fani-tarkib-shafat-matbakh.webp</image:loc>
+      <image:title>فني تركيب شفاط مطبخ محترف وتأسيس هوايات الشفاطات - كور برو</image:title>
     </image:image>
     <image:image>
       <image:loc>https://corepro-eg.com/images/hoods/tarkib-shafat-hamam-1.webp</image:loc>
+      <image:title>أعمال فتح وتخريم وتركيب شفاطات مطبخ وحمام احترافية 1</image:title>
     </image:image>
     <image:image>
       <image:loc>https://corepro-eg.com/images/hoods/tarkib-shafat-hamam-2.webp</image:loc>
+      <image:title>أعمال فتح وتخريم وتركيب شفاطات مطبخ وحمام احترافية 2</image:title>
     </image:image>
     <image:image>
       <image:loc>https://corepro-eg.com/images/hoods/tarkib-shafat-hamam-3.webp</image:loc>
+      <image:title>أعمال فتح وتخريم وتركيب شفاطات مطبخ وحمام احترافية 3</image:title>
     </image:image>
   </url>
-
-  <!-- صفحة شفاطات وبلاورات الإسكندرية -->
   <url>
     <loc>https://corepro-eg.com/hoods-blowers-alexandria</loc>
     <image:image>
       <image:loc>https://corepro-eg.com/images/hoods-alexandria/kitchen-wall-hood-900.webp</image:loc>
+      <image:title>شفاط مطبخ جداري بمدخنة معدنية فوق سطح الطهي</image:title>
     </image:image>
     <image:image>
       <image:loc>https://corepro-eg.com/images/hoods-alexandria/ceiling-ventilation-ducts-900.webp</image:loc>
+      <image:title>مجاري هواء معدنية ظاهرة ومعلقة أسفل سقف منشأة</image:title>
     </image:image>
     <image:image>
       <image:loc>https://corepro-eg.com/images/hoods-alexandria/rooftop-exhaust-system-900.webp</image:loc>
+      <image:title>تجهيزات تهوية خارجية ومخارج هواء معدنية أعلى مبنى</image:title>
     </image:image>
   </url>
-
-  <!-- صفحة الواير الماسي -->
   <url>
-    <loc>https://corepro-eg.com/wire</loc>
+    <loc>https://corepro-eg.com/prices</loc>
     <image:image>
-      <image:loc>https://corepro-eg.com/images/wire/kas-kharsana-wire-1.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://corepro-eg.com/images/wire/kas-kharsana-wire-2.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://corepro-eg.com/images/wire/kas-kharsana-wire-3.webp</image:loc>
+      <image:loc>https://corepro-eg.com/og-image.webp</image:loc>
     </image:image>
   </url>
-
-  <!-- صفحة مشاريع قص الإسكندرية -->
-  <url>
-    <loc>https://corepro-eg.com/concrete-cutting-alexandria</loc>
-    <image:image>
-      <image:loc>https://corepro-eg.com/images/core/fatahat-core-beton-1.webp</image:loc>
-    </image:image>
-  </url>
-
-  <!-- صفحة سابقة الأعمال -->
   <url>
     <loc>https://corepro-eg.com/projects</loc>
     <image:image>
       <image:loc>https://corepro-eg.com/images/projects/port-said/photo_21_2026-06-23_03-12-45.webp</image:loc>
+      <image:title>قص سور مخازن ميناء بور سعيد لتركيب جمالون حديد</image:title>
     </image:image>
     <image:image>
       <image:loc>https://corepro-eg.com/images/projects/ras-gharib/photo_1_2026-06-23_03-45-26.webp</image:loc>
+      <image:title>قص وإزالة قواعد وحوائط محطة كهرباء غرب بكر</image:title>
     </image:image>
     <image:image>
       <image:loc>https://corepro-eg.com/images/projects/andalusia/photo_1_2026-06-23_04-21-37.webp</image:loc>
+      <image:title>فتح باب لربط مبنيين بمستشفى الأندلسية</image:title>
     </image:image>
     <image:image>
       <image:loc>https://corepro-eg.com/images/projects/minya-elevator/cover.webp</image:loc>
+      <image:title>توسعة أبواب أسانسيرين تم إنشاؤهما بالخطأ في سوق الحبشي الحضري</image:title>
     </image:image>
   </url>
-
+  <url>
+    <loc>https://corepro-eg.com/saw</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-1.webp</image:loc>
+      <image:title>مقاول قص خرسانة مسلحة بالمنشار - كور برو</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-2.webp</image:loc>
+      <image:title>تنفيذ أعمال قص خرسانة وتقطيع جدران بالمنشار بواسطة مقاول متخصص 2</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/saw/kas-kharsana-menshar-3.webp</image:loc>
+      <image:title>تنفيذ أعمال قص خرسانة وتقطيع جدران بالمنشار بواسطة مقاول متخصص 3</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/sewer-holes</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/og-image.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/track-saw</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/og-image.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/wall-cutting</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/og-image.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://corepro-eg.com/wire</loc>
+    <image:image>
+      <image:loc>https://corepro-eg.com/images/wire/kas-kharsana-wire-1.webp</image:loc>
+      <image:title>معدات قص الخرسانة بالواير الماسي</image:title>
+    </image:image>
+  </url>
 </urlset>

@@ -2,9 +2,11 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "framework": "astro",
+  "trailingSlash": false,
   "redirects": [
     { "source": "/hoods-alexandria", "destination": "/hoods-blowers-alexandria", "permanent": true },
-    { "source": "/hoods-alexandria/:path*", "destination": "/hoods-blowers-alexandria", "permanent": true }
+    { "source": "/hoods-alexandria/:path*", "destination": "/hoods-blowers-alexandria", "permanent": true },
+    { "source": "/blog/tanta-mahalla-concrete-concrete-cutting", "destination": "/blog/tanta-mahalla-concrete-cutting", "permanent": true }
   ],
   "rewrites": [
     { "source": "/api/auth", "destination": "/api/auth" },

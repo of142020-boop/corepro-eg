@@ -13,9 +13,6 @@ const seoLabIntegrations = fs.existsSync(new URL('./scripts/seo-lab-dev-api.mjs'
 export default defineConfig({
   site: 'https://corepro-eg.com',
   trailingSlash: 'never',
-  redirects: {
-    '/hoods-alexandria': '/hoods-blowers-alexandria',
-  },
   integrations: [react(), ...seoLabIntegrations, sitemap({
     filter: (page) => {
       const { pathname } = new URL(page);
