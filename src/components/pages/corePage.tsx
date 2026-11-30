@@ -398,7 +398,28 @@ export default function CorePage() {
  <ul className="grid gap-2 sm:grid-cols-2 list-disc">
  {coreService.areas.map(area => <li key={area}>{area}</li>)}
  </ul>
- <p>للتفاصيل المحلية، راجع <a href="/concrete-cutting-tagamoa" className="text-emerald-800 underline">أعمال الكور والقص في التجمع الخامس</a>، أو <a href="/concrete-cutting-october" className="text-emerald-800 underline">خدمات 6 أكتوبر والشيخ زايد</a>. وإذا كان المشروع في الإسكندرية، استخدم <a href="/concrete-cutting-alexandria" className="text-emerald-800 underline">صفحة قص الخرسانة وفتحات الكور بالإسكندرية</a> للتواصل مع القسم المختص.</p>
+ <p>للتفاصيل المحلية في كل مدينة ومحافظة، انتقل مباشرة إلى صفحتها المخصصة:</p>
+ <div className="not-prose mt-4 flex flex-wrap gap-2">
+ {[
+  { href: "/concrete-cutting-alexandria", label: "صنايعي كور الإسكندرية" },
+  { href: "/concrete-cutting-tagamoa", label: "التجمع الخامس والقاهرة الجديدة" },
+  { href: "/concrete-cutting-october", label: "6 أكتوبر والشيخ زايد" },
+  { href: "/concrete-cutting-new-capital", label: "العاصمة الإدارية" },
+  { href: "/concrete-cutting-giza", label: "الجيزة والدقي والمهندسين" },
+  { href: "/concrete-cutting-mansoura", label: "المنصورة والدقهلية" },
+  { href: "/concrete-cutting-port-said-ismailia", label: "بورسعيد والإسماعيلية" },
+  { href: "/concrete-cutting-sokhna", label: "العين السخنة والجلالة" },
+  { href: "/concrete-cutting-hurghada", label: "الغردقة والجونة" },
+  { href: "/concrete-cutting-safaga", label: "سفاجا" },
+  { href: "/concrete-cutting-marsa-alam", label: "مرسى علم" },
+  { href: "/concrete-cutting-minya", label: "المنيا" },
+  { href: "/concrete-cutting-assiut", label: "أسيوط والصعيد" },
+ ].map((r) => (
+  <a key={r.href} href={r.href} className="rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-1.5 text-sm font-bold text-emerald-900 hover:bg-emerald-100 transition">
+    {r.label}
+  </a>
+ ))}
+ </div>
  </Section>
 
  <Section id="request" title="اطلب فني كور: جهّز بيانات الفتحة">

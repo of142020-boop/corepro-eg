@@ -169,14 +169,39 @@ const businessLocality =
                         width: 116,
                         height: 154,
                     },
-                    contactPoint: {
-                        "@type": "ContactPoint",
-                        telephone: "+201021507462",
-                        contactType: "customer service",
-                        areaServed: "EG",
-                        availableLanguage: "Arabic",
-                    },
-                    sameAs: ["https://wa.me/201021507462"],
+                    contactPoint: [
+                        {
+                            "@type": "ContactPoint",
+                            telephone: "+201021507462",
+                            contactType: "customer service",
+                            areaServed: "EG",
+                            availableLanguage: "Arabic",
+                        },
+                        {
+                            "@type": "ContactPoint",
+                            telephone: "+201094496839",
+                            contactType: "حجز خدمات قص الخرسانة والشفاطات في الإسكندرية",
+                            areaServed: {
+                                "@type": "City",
+                                name: "الإسكندرية",
+                                alternateName: "Alexandria",
+                            },
+                            availableLanguage: "Arabic",
+                        },
+                        {
+                            "@type": "ContactPoint",
+                            telephone: "+201015218216",
+                            contactType: "حجز خدمات الشفاطات بالقاهرة والجيزة",
+                            areaServed: ["Cairo", "Giza"],
+                            availableLanguage: "Arabic",
+                        },
+                    ],
+                    sameAs: [
+                        "https://wa.me/201021507462",
+                        "https://www.facebook.com/corproeg",
+                        "https://www.instagram.com/corproeg",
+                        "https://www.youtube.com/@corproeg",
+                    ],
                 },
             ])}
         />

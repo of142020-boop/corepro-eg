@@ -9,6 +9,40 @@ export default function ServiceAreaPage({ area }: { area: Area }) {
   const canonical = `https://corepro-eg.com/${area.slug}`;
   const faq = area.faq;
   const isAlex = area.slug === 'concrete-cutting-alexandria';
+  const geo = area.geo;
+  const areaServedEntities = [
+    {
+      '@type': 'City',
+      name: area.name,
+      alternateName: geo.englishName,
+      geo: {
+        '@type': 'GeoCoordinates',
+        latitude: geo.lat,
+        longitude: geo.lng,
+      },
+      containedInPlace: {
+        '@type': 'AdministrativeArea',
+        name: geo.governorate,
+        containedInPlace: {
+          '@type': 'Country',
+          name: 'Egypt',
+        },
+      },
+    },
+    {
+      '@type': 'GeoCircle',
+      geoMidpoint: {
+        '@type': 'GeoCoordinates',
+        latitude: geo.lat,
+        longitude: geo.lng,
+      },
+      geoRadius: geo.radiusMeters,
+    },
+    ...area.areas.map((district) => ({
+      '@type': 'Place',
+      name: district,
+    })),
+  ];
   const structuredData = [
     {
       '@context': 'https://schema.org',
@@ -17,13 +51,15 @@ export default function ServiceAreaPage({ area }: { area: Area }) {
       name: area.title,
       description: area.intro,
       url: canonical,
-      serviceType: isAlex
-        ? ['صنايعي كور في الإسكندرية', 'فتحات كور خرسانة', 'قص وتخريم الخرسانة المسلحة بالمنشار والواير الماسي']
-        : 'Concrete core drilling and concrete saw cutting',
+      serviceType: [
+        `صنايعي كور في ${area.name}`,
+        `فتحات كور خرسانة في ${area.name}`,
+        `قص الخرسانة بالمنشار الماسي في ${area.name}`,
+        'تخريم الخرسانة المسلحة',
+        'قص الخرسانة بالواير الماسي',
+      ],
       provider: { '@id': 'https://corepro-eg.com/#organization' },
-      areaServed: isAlex
-        ? { '@type': 'City', name: 'الإسكندرية', alternateName: 'Alexandria' }
-        : { '@type': 'Place', name: area.name },
+      areaServed: areaServedEntities,
       availableChannel: {
         '@type': 'ServiceChannel',
         serviceUrl: canonical,
@@ -119,71 +155,63 @@ export default function ServiceAreaPage({ area }: { area: Area }) {
             {area.serviceChoice.wireNote}{' '}
             <a href="/wire" className="text-emerald-800 underline">راجع متطلبات القص بالواير الماسي</a>.
           </p>
-          {isAlex && (
-            <div className="mt-7 overflow-x-auto rounded-2xl border border-slate-200">
-              <table className="w-full min-w-[560px] text-right text-sm text-slate-700">
-                <thead className="bg-slate-100 text-slate-900">
-                  <tr>
-                    <th className="p-3.5 font-bold">نوع الفتحة أو القص في الإسكندرية</th>
-                    <th className="p-3.5 font-bold border-r border-slate-200">المعدة المستخدمة</th>
-                    <th className="p-3.5 font-bold border-r border-slate-200">ما يُراجع قبل التنفيذ</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-slate-100 bg-white">
-                  <tr>
-                    <td className="p-3.5 font-semibold text-slate-900"><a href="/gas-holes" className="text-emerald-800 underline">فتحات الغاز الطبيعي</a> ومواسير التكييف</td>
-                    <td className="p-3.5 border-r border-slate-200">ماكينة كور ماسي (أقطار مناسبة للماسورة)</td>
-                    <td className="p-3.5 border-r border-slate-200">موضع المواسير والكهرباء وحماية السيراميك والواجهة</td>
-                  </tr>
-                  <tr>
-                    <td className="p-3.5 font-semibold text-slate-900">فتحة شفاط المطبخ والتهوية والتكييف المركزي</td>
-                    <td className="p-3.5 border-r border-slate-200">ماكينة كور ماسي بقطر مطابق للدكت</td>
-                    <td className="p-3.5 border-r border-slate-200">قطر مخرج الشفاط ومسار الطرد الخارجي وموافقة العقار</td>
-                  </tr>
-                  <tr>
-                    <td className="p-3.5 font-semibold text-slate-900"><a href="/sewer-holes" className="text-emerald-800 underline">فتحات السباكة والصرف</a> و<a href="/electrical-holes" className="text-emerald-800 underline">الكهرباء</a></td>
-                    <td className="p-3.5 border-r border-slate-200">تخريم كور رأسي أو أفقي في البلاطة أو الجدار</td>
-                    <td className="p-3.5 border-r border-slate-200">اتجاه التسليح ومواضع الكمرات وتأمين الطابق الأسفل</td>
-                  </tr>
-                  <tr>
-                    <td className="p-3.5 font-semibold text-slate-900"><a href="/wall-cutting" className="text-emerald-800 underline">فتح باب أو توسعة شباك</a> في حائط</td>
-                    <td className="p-3.5 border-r border-slate-200">منشار قص الخرسانة الماسي على سكة وميزان ليزر</td>
-                    <td className="p-3.5 border-r border-slate-200">الدور الإنشائي للجدار وتقسيم الكتلة قبل الفك</td>
-                  </tr>
-                  <tr>
-                    <td className="p-3.5 font-semibold text-slate-900"><a href="/ceiling-holes" className="text-emerald-800 underline">قص خرسانة السقف</a> وفتحة سلم أو مصعد</td>
-                    <td className="p-3.5 border-r border-slate-200">منشار قص أرضيات وأسقف أو تخريم متجاور</td>
-                    <td className="p-3.5 border-r border-slate-200">اعتماد المهندس الإنشائي والتدعيم وتنزيل الكتل</td>
-                  </tr>
-                  <tr>
-                    <td className="p-3.5 font-semibold text-slate-900">قواعد مصانع برج العرب والكتل السميكة</td>
-                    <td className="p-3.5 border-r border-slate-200">الواير الماسي أو منشار قطع عميق</td>
-                    <td className="p-3.5 border-r border-slate-200">أبعاد الكتلة، مصدر المياه والكهرباء، ومسار الونش أو الرفع</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          )}
+          <div className="mt-7 overflow-x-auto rounded-2xl border border-slate-200">
+            <table className="w-full min-w-[560px] text-right text-sm text-slate-700">
+              <thead className="bg-slate-100 text-slate-900">
+                <tr>
+                  <th className="p-3.5 font-bold">نوع الفتحة أو القص في {area.name}</th>
+                  <th className="p-3.5 font-bold border-r border-slate-200">المعدة المستخدمة</th>
+                  <th className="p-3.5 font-bold border-r border-slate-200">ما يُراجع قبل التنفيذ</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100 bg-white">
+                <tr>
+                  <td className="p-3.5 font-semibold text-slate-900"><a href="/gas-holes" className="text-emerald-800 underline">فتحات الغاز الطبيعي</a> ومواسير التكييف</td>
+                  <td className="p-3.5 border-r border-slate-200">ماكينة كور ماسي (أقطار مناسبة للماسورة)</td>
+                  <td className="p-3.5 border-r border-slate-200">موضع المواسير والكهرباء وحماية السيراميك والواجهة</td>
+                </tr>
+                <tr>
+                  <td className="p-3.5 font-semibold text-slate-900">فتحة شفاط المطبخ والتهوية والتكييف المركزي</td>
+                  <td className="p-3.5 border-r border-slate-200">ماكينة كور ماسي بقطر مطابق للدكت</td>
+                  <td className="p-3.5 border-r border-slate-200">قطر مخرج الشفاط ومسار الطرد الخارجي وموافقة العقار</td>
+                </tr>
+                <tr>
+                  <td className="p-3.5 font-semibold text-slate-900"><a href="/sewer-holes" className="text-emerald-800 underline">فتحات السباكة والصرف</a> و<a href="/electrical-holes" className="text-emerald-800 underline">الكهرباء</a></td>
+                  <td className="p-3.5 border-r border-slate-200">تخريم كور رأسي أو أفقي في البلاطة أو الجدار</td>
+                  <td className="p-3.5 border-r border-slate-200">اتجاه التسليح ومواضع الكمرات وتأمين الطابق الأسفل</td>
+                </tr>
+                <tr>
+                  <td className="p-3.5 font-semibold text-slate-900"><a href="/wall-cutting" className="text-emerald-800 underline">فتح باب أو توسعة شباك</a> في حائط</td>
+                  <td className="p-3.5 border-r border-slate-200">منشار قص الخرسانة الماسي على سكة وميزان ليزر</td>
+                  <td className="p-3.5 border-r border-slate-200">الدور الإنشائي للجدار وتقسيم الكتلة قبل الفك</td>
+                </tr>
+                <tr>
+                  <td className="p-3.5 font-semibold text-slate-900"><a href="/ceiling-holes" className="text-emerald-800 underline">قص خرسانة السقف</a> وفتحة سلم أو مصعد</td>
+                  <td className="p-3.5 border-r border-slate-200">منشار قص أرضيات وأسقف أو تخريم متجاور</td>
+                  <td className="p-3.5 border-r border-slate-200">اعتماد المهندس الإنشائي والتدعيم وتنزيل الكتل</td>
+                </tr>
+                <tr>
+                  <td className="p-3.5 font-semibold text-slate-900">قواعد المصانع والكمرات والكتل السميكة</td>
+                  <td className="p-3.5 border-r border-slate-200">الواير الماسي أو منشار قطع عميق</td>
+                  <td className="p-3.5 border-r border-slate-200">أبعاد الكتلة، مصدر المياه والكهرباء، ومسار الونش أو الرفع</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </section>
-        {isAlex && (
+        {area.blogLinks?.length > 0 && (
           <section className="mt-8 rounded-3xl border border-emerald-200 bg-emerald-50/70 p-6 md:p-9">
-            <h2 className="text-2xl font-black text-slate-900">أدلة وخدمات مرتبطة بمشروعك في الإسكندرية</h2>
+            <h2 className="text-2xl font-black text-slate-900">أدلة وخدمات مرتبطة بمشروعك في {area.name}</h2>
             <p className="mt-3 leading-8 text-slate-700">
-              لتجهيز مشروعك السكني أو التجاري في الإسكندرية بطريقة متكاملة، راجع الأدلة والخدمات المخصصة للمدينة:
+              راجع الأدلة والصفحات المخصصة لأعمال القص والتخريم والمشاريع المرتبطة بمنطقة {area.name}:
             </p>
             <div className="mt-5 grid gap-4 md:grid-cols-3">
-              <a href="/hoods-blowers-alexandria" className="rounded-2xl border border-emerald-200 bg-white p-5 hover:border-emerald-400 transition">
-                <span className="block font-bold text-emerald-900">تركيب وتأسيس الشفاطات والبلاورات بالإسكندرية</span>
-                <span className="mt-2 block text-sm leading-7 text-slate-600">تأسيس الدكت، شفاطات المطابخ والحمامات، وهود المطاعم بنفس رقم قسم الإسكندرية.</span>
-              </a>
-              <a href="/blog/alexandria-coastal-concrete-restoration" className="rounded-2xl border border-emerald-200 bg-white p-5 hover:border-emerald-400 transition">
-                <span className="block font-bold text-emerald-900">قص وترميم الخرسانة في المباني الساحلية بالإسكندرية</span>
-                <span className="mt-2 block text-sm leading-7 text-slate-600">ضوابط التعامل مع رطوبة البحر وصدأ حديد السقف قبل القص أو التخريم.</span>
-              </a>
-              <a href="/blog/alexandria-kitchen-hood-blower-guide" className="rounded-2xl border border-emerald-200 bg-white p-5 hover:border-emerald-400 transition">
-                <span className="block font-bold text-emerald-900">دليل تأسيس فتحات الشفاطات والبلاورات بالإسكندرية</span>
-                <span className="mt-2 block text-sm leading-7 text-slate-600">الفرق بين الطرد الخارجي والفلتر الكربوني، ومقاسات فتحة الكور والجبس بورد.</span>
-              </a>
+              {area.blogLinks.map((item) => (
+                <a key={item.href} href={item.href} className="rounded-2xl border border-emerald-200 bg-white p-5 hover:border-emerald-400 transition">
+                  <span className="block font-bold text-emerald-900">{item.title}</span>
+                  <span className="mt-2 block text-sm leading-7 text-slate-600">{item.desc}</span>
+                </a>
+              ))}
             </div>
           </section>
         )}

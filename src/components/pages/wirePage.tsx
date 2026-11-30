@@ -38,6 +38,21 @@ export default function WirePage() {
       <section id="wire-comparison" className="mt-8 rounded-3xl bg-white border border-slate-200 p-6 md:p-9"><h2 className="text-2xl font-black">متى تختار الواير مقارنة بالمنشار والكور؟</h2><ul className="mt-4 space-y-4 leading-8 text-slate-700"><li><a href="/core" className="text-emerald-800 underline">تخريم الكور</a>: للفتحات الدائرية لتمرير المواسير وخطوط الخدمات بحسب القطر المطلوب.</li><li><a href="/saw" className="text-emerald-800 underline">قص الخرسانة بالمنشار</a>: لخطوط القطع المستقيمة وفتحات الأبواب والنوافذ عندما تلائم أبعاد المعدة ومساحة التثبيت الموقع.</li><li>الواير الماسي: يُقيّم لبعض الكتل والعناصر الكبيرة أو مسارات القطع التي لا يلائمها المنشار القرصي؛ يتوقف الاختيار على مراجعة العنصر والتجهيزات المطلوبة.</li></ul></section>
       <section id="wire-process" className="mt-8 rounded-3xl bg-white border border-slate-200 p-6 md:p-9"><h2 className="text-2xl font-black">التجهيز قبل قص الخرسانة بالواير</h2><ol className="mt-4 list-decimal pr-6 space-y-3 leading-9 text-slate-700"><li>استلام المخططات وأبعاد العنصر ومراجعة اعتماد المهندس للتعديل الإنشائي.</li><li>تحديد مسار السلك ونقاط التثبيت ومنطقة عزل العمل وإمكانية الوصول.</li><li>مراجعة تثبيت الجزء المفصول وتدعيمه وخطة الرفع أو التجزئة قبل نهاية القطع.</li><li>تجهيز احتواء مياه التبريد والمخلفات وتحديد مسؤولية نقلها حسب الاتفاق.</li><li>تنفيذ مسارات القطع المعتمدة ومناولة الأجزاء وفق خطة الموقع.</li></ol></section>
       <section id="wire-price" className="mt-8 rounded-3xl bg-white border border-slate-200 p-6 md:p-9"><h2 className="text-2xl font-black">ما الذي يحدد تكلفة قص الخرسانة بالواير؟</h2><p className="mt-4 leading-9 text-slate-700">تشمل عوامل التقدير أبعاد القطع وسماكة العنصر والتسليح وطريقة تمرير الواير وتثبيت المعدة. تؤثر أيضاً تجهيزات الوصول والتدعيم والرفع وعدد الأجزاء وموقع المشروع. حدد إن كان المطلوب قصاً فقط أو قصاً ومناولةً ونقلاً حتى يكون نطاق عرض العمل واضحاً.</p><div className="mt-4 flex flex-wrap gap-6"><a href="/prices#wire-pricing" className="inline-block font-bold text-emerald-800 underline">تفاصيل عوامل تسعير أعمال الواير</a><a href="/blog/diamond-wire-sawing-projects" className="inline-block font-bold text-emerald-800 underline">دليل قص الخرسانة بالواير الماسي للكباري والقواعد</a></div></section>
+      <section id="wire-regions" className="mt-8 rounded-3xl bg-white border border-slate-200 p-6 md:p-9"><h2 className="text-2xl font-black">صفحات المحافظات والمدن لمشروعات القص بالواير والمنشار</h2><p className="mt-3 leading-8 text-slate-700">تصفح الصفحة المحلية المخصصة لموقع مشروعك لتأكيد التغطية وترتيبات الانتقال:</p><div className="mt-4 flex flex-wrap gap-2.5">{[
+        { href: '/concrete-cutting-alexandria', label: 'الإسكندرية وبرج العرب' },
+        { href: '/concrete-cutting-october', label: '6 أكتوبر والشيخ زايد' },
+        { href: '/concrete-cutting-tagamoa', label: 'التجمع الخامس والقاهرة الجديدة' },
+        { href: '/concrete-cutting-new-capital', label: 'العاصمة الإدارية' },
+        { href: '/concrete-cutting-giza', label: 'الجيزة' },
+        { href: '/concrete-cutting-port-said-ismailia', label: 'بورسعيد والإسماعيلية' },
+        { href: '/concrete-cutting-mansoura', label: 'المنصورة والدقهلية' },
+        { href: '/concrete-cutting-sokhna', label: 'العين السخنة والجلالة' },
+        { href: '/concrete-cutting-hurghada', label: 'الغردقة والجونة' },
+        { href: '/concrete-cutting-safaga', label: 'سفاجا' },
+        { href: '/concrete-cutting-marsa-alam', label: 'مرسى علم' },
+        { href: '/concrete-cutting-minya', label: 'المنيا' },
+        { href: '/concrete-cutting-assiut', label: 'أسيوط والصعيد' },
+      ].map(r => <a key={r.href} href={r.href} className="rounded-xl border border-emerald-200 bg-emerald-50 px-3.5 py-2 text-sm font-bold text-emerald-900 hover:bg-emerald-100 transition">{r.label}</a>)}</div></section>
       <section id="faq" className="mt-8 rounded-3xl bg-white border border-slate-200 p-6 md:p-9"><h2 className="text-2xl font-black">أسئلة عن قص الخرسانة بالواير</h2><div className="mt-5 space-y-4">{faq.map(item => <details key={item.q} className="rounded-2xl border border-slate-200 p-5"><summary className="font-bold cursor-pointer">{item.q}</summary><p className="mt-3 leading-8 text-slate-700">{item.a}</p></details>)}</div></section>
     </div>
   </div>;

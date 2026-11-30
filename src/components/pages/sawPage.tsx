@@ -564,6 +564,33 @@ export default function SawPage() {
  </aside>
  </div>
  
+ {/* Regional Hub Links */}
+ <section className="mt-10 rounded-3xl border border-slate-200 bg-white p-6 md:p-9 shadow-sm">
+   <h2 className="text-2xl font-black text-slate-900">صفحات قص وتخريم الخرسانة حسب المدينة والمحافظة</h2>
+   <p className="mt-3 text-slate-600 leading-8">إذا كان مشروعك في إحدى المحافظات أو المدن التالية، راجع الصفحة المحلية الخاصة بمنطقتك لمعرفة تفاصيل التغطية ورقم القسم:</p>
+   <div className="mt-5 flex flex-wrap gap-2.5">
+     {[
+       { href: "/concrete-cutting-alexandria", label: "قص خرسانة الإسكندرية" },
+       { href: "/concrete-cutting-tagamoa", label: "التجمع الخامس والقاهرة الجديدة" },
+       { href: "/concrete-cutting-october", label: "6 أكتوبر والشيخ زايد" },
+       { href: "/concrete-cutting-new-capital", label: "العاصمة الإدارية" },
+       { href: "/concrete-cutting-giza", label: "الجيزة" },
+       { href: "/concrete-cutting-mansoura", label: "المنصورة والدقهلية" },
+       { href: "/concrete-cutting-port-said-ismailia", label: "بورسعيد والإسماعيلية" },
+       { href: "/concrete-cutting-sokhna", label: "العين السخنة والجلالة" },
+       { href: "/concrete-cutting-hurghada", label: "الغردقة والجونة" },
+       { href: "/concrete-cutting-safaga", label: "سفاجا" },
+       { href: "/concrete-cutting-marsa-alam", label: "مرسى علم" },
+       { href: "/concrete-cutting-minya", label: "المنيا" },
+       { href: "/concrete-cutting-assiut", label: "أسيوط" },
+     ].map((r) => (
+       <a key={r.href} href={r.href} className="rounded-xl border border-sky-200 bg-sky-50 px-3.5 py-2 text-sm font-bold text-sky-900 hover:bg-sky-100 transition">
+         {r.label}
+       </a>
+     ))}
+   </div>
+ </section>
+
  {/* CTA Banner */}
  <section className="mt-10 rounded-3xl bg-slate-900 text-white overflow-hidden shadow-2xl relative">
    <div className="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_center,rgba(14,165,233,0.8),transparent_70%)]" />
