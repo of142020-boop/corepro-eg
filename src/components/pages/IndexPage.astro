@@ -66,6 +66,21 @@ const jsonLd = [
  "@type": "SpeakableSpecification",
  cssSelector: ["#faq", "h1"],
  },
+ },
+ {
+ "@context": "https://schema.org",
+ "@type": "VideoObject",
+ name: "كور برو — حلول قص وتخريم الخرسانة وتأسيس الشفاطات في مصر",
+ description: "فيديو تعريفي بخدمات كور برو في تخريم الخرسانة بالكور الماسي، وقص الجدران والأسقف بالمنشار الماسي، والقص بالواير الماسي، وتأسيس وتركيب الشفاطات والبلاورات مع تغطية القاهرة والجيزة والإسكندرية ومحافظات مصر.",
+ thumbnailUrl: [`${DOMAIN}/video/corepro-promo-poster.webp`],
+ uploadDate: "2026-12-18T19:00:00+02:00",
+ duration: "PT58S",
+ contentUrl: `${DOMAIN}/video/corepro-promo-720x1280.mp4`,
+ embedUrl: `${DOMAIN}/#promo-video`,
+ inLanguage: "ar-EG",
+ publisher: {
+ "@id": `${DOMAIN}/#organization`,
+ },
  }
 ];
 ---
@@ -98,6 +113,39 @@ const jsonLd = [
  <section class="cp-section cp-why" id="why-corepro"><div class="cp-wrap cp-why-grid"><div class="cp-why-intro cp-reveal"><p class="cp-eyebrow">التفاصيل تصنع فرق التنفيذ</p><h2 class="cp-title">الدقة ليست في القطع فقط.<br />بل في كل ما يسبقه.</h2><p class="cp-intro">نراجع طريقة العمل مع ظروف المكان، ونتفق على نطاق التنفيذ والتجهيزات. فتح العناصر الإنشائية يستلزم مراجعة المهندس المسؤول قبل البدء.</p></div><div class="cp-features">
    <article class="cp-feature cp-reveal"><Ruler size={27} /><h3>مقاسات واستخدام واضح</h3><p>قطر الفتحة وسماكة العنصر ونوع الاستخدام، بدل اختيار مقاس عام لا يناسب التمديد.</p></article><article class="cp-feature cp-reveal"><Layers size={27} /><h3>معدة تناسب طبيعة العمل</h3><p>تحديد الكور أو المنشار أو الواير بعد مراجعة العنصر والوصول وإمكانية تثبيت المعدة.</p></article><article class="cp-feature cp-reveal"><ShieldCheck size={27} /><h3>حماية الموقع والتشطيبات</h3><p>مراجعة الأثاث والكهرباء واحتواء مياه التبريد والمخلفات قبل بدء القص أو التخريم.</p></article><article class="cp-feature cp-reveal"><ClipboardCheck size={27} /><h3>اتفاق قبل التنفيذ</h3><p>توضيح الأعمال والخامات والتكلفة والاستثناءات والموعد وفق تفاصيل كل مشروع.</p></article>
  </div></div></section>
+ <section class="cp-section cp-wrap" id="promo-video">
+   <div class="rounded-3xl border border-slate-200 bg-slate-950 text-white p-6 md:p-10 shadow-xl grid gap-8 lg:grid-cols-[1.2fr_340px] lg:items-center">
+     <div>
+       <p class="cp-eyebrow" style="color:#7dd3fc">فيديو تعريفي · أقل من دقيقة</p>
+       <h2 class="mt-3 text-2xl md:text-4xl font-black leading-tight text-white">شاهد كيف ننفذ أعمال الكور والقص والتأسيس في 58 ثانية</h2>
+       <p class="mt-4 text-slate-300 leading-8 text-base">ملخص مرئي سريع لخدمات كور برو الفعلية: تخريم الخرسانة بالكور الماسي، قص الجدران والأسقف بالمنشار الماسي، القص بالواير الماسي، وتأسيس الشفاطات والبلاورات، مع توضيح خطوات المراجعة قبل التنفيذ وأرقام التواصل المباشرة.</p>
+       <ul class="mt-5 space-y-2.5 text-sm text-slate-200">
+         <li>• أقطار فتحات كور مطابقة لمقاسات الغاز والتكييف والسباكة والشفاطات.</li>
+         <li>• قطوع مستقيمة للأبواب والشبابيك والأسقف بعد المراجعة الإنشائية.</li>
+         <li>• تغطية القاهرة والجيزة والإسكندرية ومحافظات مصر حسب العنوان.</li>
+       </ul>
+       <div class="mt-6 flex flex-wrap gap-3">
+         <a class="cp-btn cp-btn-orange" href="#quote">أرسل صور ومقاسات مشروعك<ArrowLeft size={17} /></a>
+         <a class="cp-btn cp-btn-outline" href="/projects">تصفح سابقة الأعمال</a>
+       </div>
+     </div>
+     <div class="mx-auto w-full max-w-[320px] rounded-2xl overflow-hidden border border-sky-400/30 bg-slate-900 shadow-2xl">
+       <video
+         controls
+         preload="none"
+         playsinline
+         poster="/video/corepro-promo-poster.webp"
+         width="720"
+         height="1280"
+         aria-label="فيديو تعريفي بخدمات كور برو لقص وتخريم الخرسانة وتأسيس الشفاطات"
+         class="block w-full h-auto aspect-[9/16] bg-slate-950"
+       >
+         <source src="/video/corepro-promo-720x1280.mp4" type="video/mp4" />
+         متصفحك لا يدعم تشغيل الفيديو. يمكنك <a href="/video/corepro-promo-720x1280.mp4" class="underline text-sky-300">تحميل الفيديو مباشرة</a>.
+       </video>
+     </div>
+   </div>
+ </section>
  <section class="cp-section cp-wrap"><div class="cp-project-banner cp-reveal"><div><p class="cp-eyebrow">أعمال وتطبيقات</p><h2>شاهد كيف تختلف متطلبات كل عمل.</h2><p>تصفح أمثلة الخدمات والصور المعروضة في سابقة الأعمال، وراجع الخدمة المناسبة لحالتك قبل إرسال تفاصيل المشروع.</p></div><a class="cp-btn cp-btn-outline" href="/projects">تصفح سابقة الأعمال<ArrowLeft size={18} /></a></div></section>
  <QuickQuote />
  <section class="cp-section cp-wrap" id="work-process"><p class="cp-eyebrow">خطوات العمل</p><h2 class="cp-title mt-3">من أول مقاس… إلى آخر مراجعة.</h2><div class="cp-process">
